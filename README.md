@@ -198,7 +198,7 @@ C'est NORMAL et INTENTIONNEL - c'est l'objectif pédagogique.
 
 ## Modules Avancés Ajoutés
 
-### Module 5 : DLL & Shellcode Injection ⭐⭐⭐⭐⭐
+### Module 5 : DLL & Shellcode Injection 
 
 **Fichiers**:
 - `src/05_injection/dll_inject.nim` - Injecteur DLL
@@ -218,7 +218,7 @@ nim c --app:lib -d:release -d:mingw --os:windows \
 
 ---
 
-### Module 6 : UAC Bypass ⭐⭐⭐⭐
+### Module 6 : UAC Bypass 
 
 **Fichier**: `src/06_privesc/uac_bypass.nim`
 
