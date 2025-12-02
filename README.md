@@ -10,13 +10,13 @@ Comprendre comment fonctionnent les malwares pour mieux les détecter et s'en pr
 
 ## Structure Progressive
 
-### Module 1 : Basics (Reconnaissance) ⭐
+### Module 1 : Basics (Reconnaissance) 
 - `system_recon.nim` - Collecte d'informations système
 - **Concepts**: Exécution commandes, variables env, fichiers
 - **Difficulté**: Débutant
 - **Droits**: Aucun admin requis
 
-### Module 2 : Persistence ⭐⭐
+### Module 2 : Persistence 
 - `registry_persist.nim` - Persistence via registre
 - `hosts_hijack.nim` - Modification fichier hosts
 - `watchdog.nim` - Surveillance et réparation
@@ -24,14 +24,14 @@ Comprendre comment fonctionnent les malwares pour mieux les détecter et s'en pr
 - **Difficulté**: Intermédiaire
 - **Droits**: Administrateur requis
 
-### Module 3 : Evasion ⭐⭐⭐
+### Module 3 : Evasion 
 - `anti_vm.nim` - Détection machines virtuelles
 - `anti_debug.nim` - Détection débogueurs
 - **Concepts**: Détection environnement, techniques anti-analyse
 - **Difficulté**: Intermédiaire
 - **Droits**: Aucun admin requis
 
-### Module 4 : Network (C2) ⭐⭐⭐⭐
+### Module 4 : Network (C2) 
 - `simple_beacon.nim` - Communication basique
 - `reverse_shell.nim` - Shell interactif distant
 - `c2_server.py` - Serveur de contrôle Python
@@ -39,7 +39,7 @@ Comprendre comment fonctionnent les malwares pour mieux les détecter et s'en pr
 - **Difficulté**: Avancé
 - **Droits**: Variable selon actions
 
-### Module 5 : Injection ⭐⭐⭐⭐⭐
+### Module 5 : Injection 
 - `dll_inject.nim` - Injection DLL
 - `shellcode_inject.nim` - Injection shellcode
 - **Concepts**: Manipulation processus, mémoire, WinAPI
@@ -115,35 +115,6 @@ Documentation détaillée pour chaque module :
 - [Module 4 - Network C2](docs/04_network.md)
 - [Module 5 - Injection](docs/05_injection.md)
 
-## Parcours d'Apprentissage
-
-### Semaine 1 : Fondamentaux
-- ✅ Lire docs Module 1
-- ✅ Compiler `system_recon.nim`
-- ✅ Tester en VM
-- ✅ Comprendre collecte d'infos
-
-### Semaine 2 : Persistence
-- ✅ Module 2 complet
-- ✅ Analyser avec Process Monitor
-- ✅ Écrire règles YARA basiques
-- ✅ Restaurer snapshot VM
-
-### Semaine 3 : Évasion
-- ✅ Module 3 : Anti-VM/Debug
-- ✅ Tester dans différents environnements
-- ✅ Bypass techniques
-
-### Semaine 4 : Réseau
-- ✅ Module 4 : C2 beacon
-- ✅ Setup serveur Python
-- ✅ Communication chiffrée
-
-### Semaine 5 : Avancé
-- ✅ Module 5 : Injection
-- ✅ Process hollowing
-- ✅ Forensics analysis
-
 ## Sécurité et Éthique
 
 ### ✅ Utilisations LÉGITIMES
@@ -167,11 +138,11 @@ Documentation détaillée pour chaque module :
 
 Chaque module inclut :
 
-- 🔍 **Détection**: Comment repérer cette technique
-- 📜 **Règles YARA**: Signatures de détection
-- 📊 **Logs Windows**: Event IDs à surveiller
-- 🚨 **IOCs**: Indicateurs de compromission
-- 💊 **Mitigation**: Comment se protéger
+- **Détection**: Comment repérer cette technique
+- **Règles YARA**: Signatures de détection
+- **Logs Windows**: Event IDs à surveiller
+- **IOCs**: Indicateurs de compromission
+- **Mitigation**: Comment se protéger
 
 ## Lab Setup Recommandé
 
@@ -189,14 +160,6 @@ Windows 11 VM (UTM)
 ├─ Outils: Process Monitor, Wireshark
 └─ Restaurer après chaque test
 ```
-
-## Statistiques Projet
-
-- **Modules**: 5
-- **Fichiers sources**: 10+
-- **Documentation**: 5+ guides
-- **Lignes de code**: ~2000
-- **Niveau**: Débutant → Expert
 
 ## Ressources Externes
 
@@ -230,11 +193,6 @@ C'est NORMAL et INTENTIONNEL - c'est l'objectif pédagogique.
 
 **Ne compilez et n'exécutez QUE dans des environnements de test isolés.**
 
----
-
-**"With great power comes great responsibility"** 🕷️
-
-*Projet créé à des fins éducatives - Apprenez à attaquer pour mieux défendre*
 
 ---
 
