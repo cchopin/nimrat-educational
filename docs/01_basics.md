@@ -1,10 +1,10 @@
 # Module 1 : System Reconnaissance
 
-## 🎯 Objectif
+## Objectif
 
 Apprendre à collecter des informations sur un système cible sans éveiller les soupçons.
 
-## 📖 Concepts Expliqués
+## Concepts Expliqués
 
 ### Exécution de commandes système
 
@@ -30,13 +30,13 @@ writeFile(path, content)
 
 Sauvegarde des données collectées.
 
-## 🔨 Compilation
+## Compilation
 
 ```bash
 ./build.sh 01_basics system_recon
 ```
 
-## 🧪 Test
+## Test
 
 ```powershell
 # Dans Windows VM
@@ -46,7 +46,7 @@ Sauvegarde des données collectées.
 notepad C:\Users\Public\recon_report.txt
 ```
 
-## 🛡️ Détection
+## Détection
 
 **IOCs:**
 - Fichier: `C:\Users\Public\recon_report.txt`
@@ -68,6 +68,6 @@ rule Nim_Recon {
 }
 ```
 
-## ➡️ Prochaine Étape
+## Prochaine Étape
 
 Module 2 : Persistence
