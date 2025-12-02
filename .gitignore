@@ -1,0 +1,28 @@
+# Nim
+nimcache/
+*.exe
+*.dll
+*.dylib
+*.so
+
+# Builds
+builds/
+*.o
+*.a
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backups
+*.backup
+*.bak
